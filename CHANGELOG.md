@@ -1,3 +1,9 @@
+## [1.72.2](https://github.com/sdavisde/tres-dias-platform/compare/v1.72.1...v1.72.2) (2026-12-08)
+
+### Bug Fixes
+
+- **results:** only log failed results in logFailures ([5c5e1fb](https://github.com/sdavisde/tres-dias-platform/commit/5c5e1fb771df44a3bd9663b8befc09a9179a7786))
+
 ## [1.72.1](https://github.com/sdavisde/tres-dias-platform/compare/v1.72.0...v1.72.1) (2026-11-08)
 
 ### Reverts
