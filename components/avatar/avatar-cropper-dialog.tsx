@@ -19,6 +19,7 @@ import { Label } from '@/components/ui/label'
 import { getCroppedWebpBlob } from '@/lib/avatar/crop-image'
 import { validateAvatarFile } from '@/lib/avatar/validate-file'
 import { isErr } from '@/lib/results'
+import { toast } from 'sonner'
 import { toastError } from '@/lib/toast-error'
 
 type AvatarCropperDialogProps = {
@@ -91,7 +92,7 @@ export function AvatarCropperDialog({
 
       const validation = validateAvatarFile(file)
       if (isErr(validation)) {
-        toastError(validation.error)
+        toast.warning(validation.error)
         return
       }
 

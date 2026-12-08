@@ -302,8 +302,16 @@ export const safeParse = <T>(
  * const [result1, result2, result3] = await Promise.all([op1(), op2(), op3()])
  * Results.logFailures(result1, result2, result3)
  */
+/** Matches the denials `authorizedAction` returns ('Forbidden: …'). */
+const isPermissionDenial = (error: unknown) =>
+  typeof error === 'string' && error.startsWith('Forbidden')
+
 export const logFailures = (...results: Array<Result<unknown, unknown>>) => {
-  results.filter(isErr).forEach((r) => logger.error(r.error))
+  results
+    .filter(isErr)
+    // Pages degrade on a permission the viewer lacks; only real failures are worth an error.
+    .filter((r) => !isPermissionDenial(r.error))
+    .forEach((r) => logger.error(r.error))
 }
 
 type JsonResponseOptions<E, D> = {

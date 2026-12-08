@@ -30,9 +30,8 @@ export function userHasPermission(
     return true
   }
 
-  const requiredPermissions = new Set(permissions)
-  // return whether or not the permissions set has any in common with the user's permissions
-  return requiredPermissions.intersection(user.permissions).size > 0
+  // Not Set.prototype.intersection: Safari < 17 lacks it.
+  return permissions.some((permission) => user.permissions.has(permission))
 }
 
 export function canImpersonate(user: User | null): boolean {
