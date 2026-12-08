@@ -1,3 +1,9 @@
+## [1.72.3](https://github.com/sdavisde/tres-dias-platform/compare/v1.72.2...v1.72.3) (2026-12-08)
+
+### Bug Fixes
+
+- stop reporting expected failures to Sentry and fix Safari 16 login ([3654e1b](https://github.com/sdavisde/tres-dias-platform/commit/3654e1b2a97653d136739e9143f0004ae382354c))
+
 ## [1.72.2](https://github.com/sdavisde/tres-dias-platform/compare/v1.72.1...v1.72.2) (2026-12-08)
 
 ### Bug Fixes
