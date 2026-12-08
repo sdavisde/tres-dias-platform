@@ -303,7 +303,7 @@ export const safeParse = <T>(
  * Results.logFailures(result1, result2, result3)
  */
 export const logFailures = (...results: Array<Result<unknown, unknown>>) => {
-  results.forEach((r) => logger.error(r.error))
+  results.filter(isErr).forEach((r) => logger.error(r.error))
 }
 
 type JsonResponseOptions<E, D> = {
