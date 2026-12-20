@@ -1,3 +1,9 @@
+## [1.72.4](https://github.com/sdavisde/tres-dias-platform/compare/v1.72.3...v1.72.4) (2026-12-20)
+
+### Bug Fixes
+
+- **sentry:** ignore errors from Brave iOS's injected **firefox** scripts ([b6d57db](https://github.com/sdavisde/tres-dias-platform/commit/b6d57db3d6f56e22b0a68a5380bcc7b4e10b1081))
+
 ## [1.72.3](https://github.com/sdavisde/tres-dias-platform/compare/v1.72.2...v1.72.3) (2026-12-08)
 
 ### Bug Fixes
