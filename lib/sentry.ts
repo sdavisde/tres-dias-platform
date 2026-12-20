@@ -1,13 +1,4 @@
-/**
- * Browser errors thrown by scripts a browser injects into every page, not by
- * our code. Brave for iOS (built on Firefox for iOS) injects reader-mode and
- * YouTube helpers under `window.__firefox__`; when they run before their
- * setup they throw e.g. "undefined is not an object (evaluating
- * 'window.__firefox__.reader')" or "Can't find variable: __firefox__".
- *
- * Keep each pattern specific to one injected script. Safari/WebKit errors in
- * general must still reach Sentry.
- */
+// Brave on iOS injects its own `window.__firefox__` scripts, which throw on our pages.
 export const injectedScriptErrors: RegExp[] = [/__firefox__/]
 
 /**
