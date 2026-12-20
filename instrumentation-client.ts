@@ -3,8 +3,11 @@
 // https://docs.sentry.io/platforms/javascript/guides/nextjs/
 
 import * as Sentry from '@sentry/nextjs'
-import { sentryOptions } from '@/lib/sentry'
+import { injectedScriptErrors, sentryOptions } from '@/lib/sentry'
 
-Sentry.init(sentryOptions)
+Sentry.init({
+  ...sentryOptions,
+  ignoreErrors: injectedScriptErrors,
+})
 
 export const onRouterTransitionStart = Sentry.captureRouterTransitionStart

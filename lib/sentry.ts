@@ -1,3 +1,6 @@
+// Brave on iOS injects its own `window.__firefox__` scripts, which throw on our pages.
+export const injectedScriptErrors: RegExp[] = [/__firefox__/]
+
 /**
  * Options shared by the client, server and edge `Sentry.init` calls.
  *
