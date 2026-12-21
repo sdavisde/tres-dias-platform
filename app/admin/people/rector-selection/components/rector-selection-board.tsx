@@ -428,8 +428,8 @@ export function RectorSelectionBoard({
 
       <p className="mt-3 text-[13px] text-muted-foreground">
         Ready = Head or Assistant Head · a section-head role · two rollos ·
-        Dining. A rollo is given as Table Leader, its own job, so each missing
-        rollo is a separate weekend.
+        Dining or Kitchen. A rollo is given as Table Leader, its own job, so
+        each missing rollo is a separate weekend.
       </p>
     </>
   )

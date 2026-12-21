@@ -145,6 +145,7 @@ export enum CHARole {
   DORM = 'Dorm',
   HEAD_DINING = 'Head Dining',
   DINING = 'Dining',
+  KITCHEN = 'Kitchen',
   HEAD_MOBILE = 'Head Mobile',
   MOBILE = 'Mobile',
   ESCORT = 'Escort',

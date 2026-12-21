@@ -84,11 +84,12 @@ Rollos (prepared talks) are assigned to specific roles and tracked in `weekend_r
 
 ## Dining & Food
 
-| Role            | Description         |
-| --------------- | ------------------- |
-| **Head Dining** | _TODO: description_ |
-| **Dining**      | _TODO: description_ |
-| **Smoker**      | _TODO: description_ |
+| Role            | Description                                                                                                    |
+| --------------- | -------------------------------------------------------------------------------------------------------------- |
+| **Head Dining** | _TODO: description_                                                                                            |
+| **Dining**      | _TODO: description_                                                                                            |
+| **Kitchen**     | Same access as Dining and counts toward rector readiness the same way; kept separate to tell volunteers apart. |
+| **Smoker**      | _TODO: description_                                                                                            |
 
 ## Support & Operations
 

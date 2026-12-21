@@ -130,6 +130,7 @@ export const DEFAULT_ROSTER_TEMPLATE: TemplateCategory[] = [
       { role: CHARole.HEAD_DINING, required: true },
       { role: CHARole.DINING, required: true },
       { role: CHARole.DINING, required: true },
+      { role: CHARole.KITCHEN, required: false },
     ],
   },
   {
