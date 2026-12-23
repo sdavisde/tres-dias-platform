@@ -1,3 +1,9 @@
+## [1.73.0](https://github.com/sdavisde/tres-dias-platform/compare/v1.72.4...v1.73.0) (2026-12-23)
+
+### Features
+
+- add Kitchen CHA role ([b375e04](https://github.com/sdavisde/tres-dias-platform/commit/b375e043b89e192d6dc88fbffd6dbd78f6eeaa4c))
+
 ## [1.72.4](https://github.com/sdavisde/tres-dias-platform/compare/v1.72.3...v1.72.4) (2026-12-20)
 
 ### Bug Fixes
