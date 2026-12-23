@@ -230,6 +230,7 @@ const CHA_ROLE_PERMISSIONS: Readonly<Record<CHARole, readonly Permission[]>> = {
   ],
   [CHARole.HEAD_DINING]: [],
   [CHARole.DINING]: [],
+  [CHARole.KITCHEN]: [],
   [CHARole.HEAD_MOBILE]: [],
   [CHARole.MOBILE]: [],
   [CHARole.ESCORT]: [],

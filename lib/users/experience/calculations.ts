@@ -34,7 +34,12 @@ export const TEAM_HEAD_ROLES: CHARole[] = [
   CHARole.HEAD_MOBILE,
 ]
 
-const DINING_ROLES: string[] = [CHARole.DINING, CHARole.HEAD_DINING]
+// Kitchen counts the same as Dining toward rector readiness.
+const DINING_ROLES: string[] = [
+  CHARole.DINING,
+  CHARole.KITCHEN,
+  CHARole.HEAD_DINING,
+]
 
 export function calculateExperienceLevel(
   distinctWeekendCount: number

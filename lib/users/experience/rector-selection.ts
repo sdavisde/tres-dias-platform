@@ -41,6 +41,7 @@ const HEAD_OF_SECTION: Partial<Record<CHARole, CHARole>> = {
   [CHARole.TABLE]: CHARole.HEAD_TABLE,
   [CHARole.DORM]: CHARole.HEAD_DORM,
   [CHARole.DINING]: CHARole.HEAD_DINING,
+  [CHARole.KITCHEN]: CHARole.HEAD_DINING,
   [CHARole.MOBILE]: CHARole.HEAD_MOBILE,
 }
 

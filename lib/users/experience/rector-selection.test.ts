@@ -28,6 +28,15 @@ describe('calculateRectorGap', () => {
     expect(gap).toMatchObject({ missing: [], weekendsAway: 0, rollosGiven: 2 })
   })
 
+  it('counts Kitchen the same as Dining', () => {
+    const gap = calculateRectorGap([
+      rec(CHARole.ASSISTANT_HEAD, 'DTTD#9'),
+      rec(CHARole.HEAD_CHAPEL, 'DTTD#10', Rollo.IDEALS),
+      rec(CHARole.KITCHEN, 'DTTD#11', Rollo.STUDY),
+    ])
+    expect(gap).toMatchObject({ missing: [], weekendsAway: 0 })
+  })
+
   it('suggests the head of the most-served section', () => {
     const gap = calculateRectorGap([
       rec(CHARole.ASSISTANT_HEAD, 'DTTD#9'),
